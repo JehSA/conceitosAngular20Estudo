@@ -1,0 +1,15 @@
+<div class="flex flex-col gap-6 ">
+    <app-title
+        main="Contador"
+        sub="Exemplo de contador com Angular 20+"
+    ></app-title>
+
+    <div class="flex flex-col gap-4">
+        <span class="text-5xl font-black">{{ count() }}</span>
+        <div class="flex gap-3">
+            <button class="btn btn-primary" (click)="increment()">Incrementar</button>
+            <button class="btn btn-secondary" (click)="decrement()">Decrementar</button>
+            <button class="btn btn-danger" (click)="reset()">Resetar</button>
+        </div>
+    </div>
+</div>
